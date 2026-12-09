@@ -1,20 +1,20 @@
 {
-  "name": "python_interface",
-  "package": "python-interface",
-  "version": "1.0.0",
-  "title": "مكتبة python_interface — مكتبة interface للغة APL للغة APL",
-  "description": "مكتبة interface للغة APL. كلمات عربية للغة APL تلف حزمة interface.",
-  "entry": "python_interface_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-interface"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_interface"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_interface"
+ "name": "python_interface",
+ "package": "python-interface",
+ "version": "1.0.0",
+ "title": "مكتبة python_interface للغة APL",
+ "description": "مكتبة interface للغة APL. كلمات عربية للغة APL تلف حزمة interface.",
+ "entry": "python_interface_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-interface"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_interface"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_interface"
 }
