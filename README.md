@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة python_interface للغة APL
 
 مكتبة interface للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `interface`.
